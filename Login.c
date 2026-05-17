@@ -7,8 +7,8 @@ void Login() {
     char senha[30] = "teste123";
     int autenticado = 0;
 
-    char inputUsuario[30];
-    char inputSenha[30];
+    char inputUsuario[20];
+    char inputSenha[20];
 
     do {
         // **
@@ -16,7 +16,7 @@ void Login() {
         printf("      LOGIN\n");
         printf("==================\n");
 
-        printf("Usu·rio: ");
+        printf("Usu√°rio: ");
         scanf("%29s", inputUsuario);
 
         printf("Senha: ");
@@ -30,7 +30,7 @@ void Login() {
         else {
             system("cls");
             // **
-            printf("\n!!! Usu·rio ou senha incorretos. Tente novamente. !!!\n");
+            printf("\n!!! Usu√°rio ou senha incorretos. Tente novamente. !!!\n");
         }
 
     } while (autenticado == 0);
