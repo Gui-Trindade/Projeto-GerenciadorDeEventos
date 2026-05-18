@@ -17,10 +17,10 @@ void Login() {
         printf("==================\n");
 
         printf("Usuário: ");
-        scanf("%29s", inputUsuario);
+        scanf("%s", inputUsuario);
 
         printf("Senha: ");
-        scanf("%29s", inputSenha);
+        scanf("%s", inputSenha);
 
         if (strcmp(inputUsuario, usuario) == 0 && strcmp(inputSenha, senha) == 0) {
             system("cls");
