@@ -7,16 +7,32 @@
 void Login();
 
 int main() {
+    int opcao;
+
     setlocale(LC_ALL, "");
     Login();
 
-    printf("----- Selecione uma op��o -----");
+    printf("----- Selecione uma opçãoo -----");
 
-    printf("\n1. Cadastrar Eventos");
-    printf("\n2. Listar Eventos");
-    printf("\n3. Inscrever Participantes");
-    printf("\n4. Exibir Participantes Inscritos");
-    printf("\n4. Confirmar Presen�a de Participantes");
+    do {
+        printf("\n----- Selecione uma opção -----\n");
+        printf("1. Cadastrar Eventos\n");
+        printf("2. Listar Eventos\n");
+        printf("3. Inscrever Participantes\n");
+        printf("4. Exibir Participantes Inscritos\n");
+        printf("5. Confirmar Presença de Participantes\n");
+        printf("0. Sair do Programa\n");
 
+        scanf("%i", &opcao);
+
+    switch(opcao){
+        case 1: Cadastro(); break;
+        case 2: Evento(); break;
+        case 3: Inscrever(); break;
+        case 4: Exibir(); break;
+        case 5: Presenca(); break;
+        default: printf("Opção Invalida, tente novamente");
+    }
+        } while(opcao != 0);
     return 0;
 }
